@@ -41,7 +41,6 @@ The findings are presented in a 4-page interactive Power BI dashboard.
 
 ## Files in This Repository
 - sales_analysis.ipynb — Python cleaning and EDA notebook
- - cleaned_sales_data.csv — Too large for GitHub (530K rows). 
   Run sales_analysis.ipynb with the raw data.csv to regenerate it.
 - Business_Sales_Dashboard.pbix — Power BI dashboard file
 - screenshots/ — Dashboard page screenshots
